@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /menu.html
+Disallow: /tawajuh.html
+Disallow: /teacher.html
+
+Sitemap: https://portfolio.zayrox1.us.ci/sitemap.xml
